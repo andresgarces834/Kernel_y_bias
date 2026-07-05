@@ -12,10 +12,10 @@ export const site = {
     "Kernel & Bias construye infraestructura inteligente para comercios en Latinoamérica. Payfy, nuestro primer producto, anuncia por voz los pagos QR de tu negocio sin que tengas que revisar el celular.",
   // TODO: reemplazar por el dominio definitivo cuando esté registrado.
   url: "https://kernelybias.com",
-  email: "contacto@kernelybias.com",
-  salesEmail: "ventas@kernelybias.com",
-  // TODO: reemplazar por el número de WhatsApp Business real (formato internacional, sin "+").
-  whatsapp: "573000000000",
+  // TODO: reemplazar por los correos corporativos (contacto@/ventas@) cuando existan.
+  email: "andres.garces1289@gmail.com",
+  salesEmail: "andres.garces1289@gmail.com",
+  whatsapp: "573123946181",
   location: "Colombia",
   foundedYear: 2026,
   social: {

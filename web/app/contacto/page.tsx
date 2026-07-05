@@ -80,24 +80,38 @@ export default function ContactoPage() {
                 Correo electrónico
               </h2>
               <div className="mt-2 flex-1 space-y-3 text-sm leading-relaxed text-muted">
-                <p>
-                  General y soporte:{" "}
-                  <a
-                    href={`mailto:${site.email}`}
-                    className="font-medium text-ink underline-offset-4 hover:underline"
-                  >
-                    {site.email}
-                  </a>
-                </p>
-                <p>
-                  Ventas y distribución:{" "}
-                  <a
-                    href={`mailto:${site.salesEmail}`}
-                    className="font-medium text-ink underline-offset-4 hover:underline"
-                  >
-                    {site.salesEmail}
-                  </a>
-                </p>
+                {(site.email as string) === (site.salesEmail as string) ? (
+                  <p>
+                    Contacto, soporte y ventas:{" "}
+                    <a
+                      href={`mailto:${site.email}`}
+                      className="font-medium text-ink underline-offset-4 hover:underline"
+                    >
+                      {site.email}
+                    </a>
+                  </p>
+                ) : (
+                  <>
+                    <p>
+                      General y soporte:{" "}
+                      <a
+                        href={`mailto:${site.email}`}
+                        className="font-medium text-ink underline-offset-4 hover:underline"
+                      >
+                        {site.email}
+                      </a>
+                    </p>
+                    <p>
+                      Ventas y distribución:{" "}
+                      <a
+                        href={`mailto:${site.salesEmail}`}
+                        className="font-medium text-ink underline-offset-4 hover:underline"
+                      >
+                        {site.salesEmail}
+                      </a>
+                    </p>
+                  </>
+                )}
               </div>
               <a href={`mailto:${site.email}`} className="btn btn-ghost mt-6">
                 Escribir correo
