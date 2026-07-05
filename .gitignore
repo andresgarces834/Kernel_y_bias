@@ -3,5 +3,5 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
-# Configuración local de Claude Code
-.claude/settings.local.json
+# Configuración local de Claude Code (solo local, no va al repositorio)
+.claude/
